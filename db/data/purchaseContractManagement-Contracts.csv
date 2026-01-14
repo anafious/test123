@@ -1,0 +1,5 @@
+ID,supplier_ID,title,description,status,startDate,endDate
+550e8400-e29b-41d4-a716-446655440011,550e8400-e29b-41d4-a716-446655440001,"Software Development Services","Annual contract for custom software development and maintenance services","Active","2024-01-01","2024-12-31"
+550e8400-e29b-41d4-a716-446655440012,550e8400-e29b-41d4-a716-446655440002,"Office Supplies Contract","Quarterly supply contract for office materials and equipment","Active","2024-01-01","2024-03-31"
+550e8400-e29b-41d4-a716-446655440013,550e8400-e29b-41d4-a716-446655440003,"Consulting Services","Strategic consulting services for digital transformation","Active","2024-02-01","2024-07-31"
+550e8400-e29b-41d4-a716-446655440014,550e8400-e29b-41d4-a716-446655440004,"Quality Assurance Services","Quality testing and assurance services for product development","Pending","2024-03-01","2024-08-31"

@@ -1,0 +1,5 @@
+ID,name,email,phone,address,status
+550e8400-e29b-41d4-a716-446655440001,"TechCorp Solutions","contact@techcorp.com","+1-555-0101","123 Tech Street, Silicon Valley, CA 94000","Active"
+550e8400-e29b-41d4-a716-446655440002,"Global Supply Co","info@globalsupply.com","+1-555-0102","456 Supply Ave, New York, NY 10001","Active"
+550e8400-e29b-41d4-a716-446655440003,"Innovation Partners","sales@innovationpartners.com","+1-555-0103","789 Innovation Blvd, Austin, TX 78701","Active"
+550e8400-e29b-41d4-a716-446655440004,"Quality Systems Ltd","contact@qualitysystems.com","+1-555-0104","321 Quality Lane, Boston, MA 02101","Inactive"
